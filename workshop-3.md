@@ -1,3 +1,5 @@
+ -Sebastian David Rodriguez Cortes -David Galeano Méndez -Camilo Andres Navarro Ortiz
+
 Parte 1
 ipconfig: permite obtener datos de la configuración de red TCP/IP.
 https://openwebinars.net/blog/20-comandos-de-red-mas-importantes-en-windows/ 
