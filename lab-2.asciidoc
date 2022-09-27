@@ -1,0 +1,48 @@
+Procedure (1, 5):
+1. Create the rack 3, and install within it the router 3 (2811) and the switch 3 (2960)
+2. “Tie” all PCs to the switches and routers in the physical view through the racks
+3. Check on the logical view that the last step was completed successfully.
+4. Insert the IPs provided on the guide into each and every PC.
+5. Likewise, add the default gateways
+6. The VLANs can be configured either through the CLI or the configuration menu itself
+7. In order to configure the IPs per VLAN, the next commands must be inputted in this order:
+     a. enable 
+     b. config t
+     c. interface VLAN YY
+     d. IP address MMMM
+     e. no shutdown
+8. Where YY is the id of the IP to configure and MMMM is the subnet mask
+9. Proceed with all 3 switches to configure the 3 PCs each one has
+10. In order to make sure that all IPs have been configured correctly, use the following command: show run
+11. This command will show a lot of information, and, among all of that, it demonstrates that the IPs and VLANs have been configured correctly: 
+    Show IP interface brief
+12. This command will show a brief of the interface: Show VLAN brief
+13. This will show the information on the VLAN configuration
+
+P.D: The X on the chart down here is replaced by a 2 on our config, because we are the group number 2
+
+6.
+In order to test the conection between PC’s on the same VLAN, the ping command can be used, it is really efective at showing the connectivity, no, the PC’s do not have a connection to their default gateway, mostly because the can already connect to other gateways: Yes, thereis connection on PC’s between VLAN’s because the same ping command works.
+
+![imagen_2022-09-26_210225641](https://user-images.githubusercontent.com/88167644/192414085-4a7e7b75-cd2e-4b0b-934d-0c4bb2b1a418.png)
+7.
+Yes, STP protocol was used in order to abide by the rules given by the workshop, and the packets are perfectly capable of bridging between the switches.
+8.
+![imagen_2022-09-26_210248918](https://user-images.githubusercontent.com/88167644/192414136-c26d8c38-40f1-40d6-b1f6-3441da39ee2e.png)
+9.
+No, we actually could not complete this step, it always ended in request timeout due to issues with cisco password which we did not know and caused errors.
+10.
+By checking the picture above, it can be seen that connectivity between VLAN’s is more than possible, the traffic in LAN is for the most part the communication between the switches in order to address the switch 3 as root, apart from that just usual packet transference when needed, between two different pcs on different VLAN’s, this data traffic will always go to the root switch first, and afterwards the router, from there it will take the shortest route to its destination, and because of the things that can be seen on the pictures, the unicast packets perfectly work without causing a broadcast storm.
+
+Context, a packet sent between PC1 and PC4
+![imagen_2022-09-26_210335090](https://user-images.githubusercontent.com/88167644/192414224-2188c35f-5517-453a-99f0-50e80ba86bea.png)
+
+![imagen_2022-09-26_210341139](https://user-images.githubusercontent.com/88167644/192414232-e0eefbc5-d5d9-4251-a0e6-bb46e56c8bd9.png)
+
+![imagen_2022-09-26_210348676](https://user-images.githubusercontent.com/88167644/192414254-272e0bcd-a071-4b05-a895-060d54af4645.png)
+![imagen_2022-09-26_210353673](https://user-images.githubusercontent.com/88167644/192414269-8e283e26-c046-4507-b933-8ce20800b3f7.png)
+![imagen_2022-09-26_210358730](https://user-images.githubusercontent.com/88167644/192414280-14547578-1032-4a05-8948-27dad2fa099a.png)
+![imagen_2022-09-26_210404790](https://user-images.githubusercontent.com/88167644/192414296-d78b92f6-7f4c-4bf5-972e-7998e7b264dd.png)
+![imagen_2022-09-26_210413542](https://user-images.githubusercontent.com/88167644/192414316-60d94dc2-a794-456e-820c-3f2c756c6205.png)
+![imagen_2022-09-26_210420554](https://user-images.githubusercontent.com/88167644/192414330-ad030af1-26e7-406c-9656-66d6418f6d25.png)
+![imagen_2022-09-26_210425626](https://user-images.githubusercontent.com/88167644/192414340-f39805c4-f018-44c2-bd23-d21b9e21a80c.png)
