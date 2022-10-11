@@ -8,6 +8,7 @@ miembros:  -Sebastian David Rodriguez Cortes -David Galeano Méndez -Camilo Andr
 
 y luego asignamos las ip a cada pc, correspondiente a su vlan
 
-![unknown](https://user-images.githubusercontent.com/88167644/195217854-f4db2d9e-7027-4773-bcec-c52b72dcf3ba.png)
+<img width="121" alt="unknown - copia" src="https://user-images.githubusercontent.com/88167644/195218751-2050fbf1-1c62-470e-95c2-043adfca0b75.png">
+
 
 
