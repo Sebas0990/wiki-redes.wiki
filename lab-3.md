@@ -15,7 +15,9 @@ y luego asignamos las ip a cada pc, correspondiente a su vlan
 4. Para configurar los switches 1, 2, 4 se configuran las 4 vlan en los puertos asignados en el documento:
 ![unknown (4)](https://user-images.githubusercontent.com/88167644/195225995-c1e4075b-7a6e-4514-a99d-0eea8a17db2b.png)
 
-Para el switch 3
+Para el switch 3 se configuro su conexion con los otros 3 switch
+![unknown (6)](https://user-images.githubusercontent.com/88167644/195227587-2812a5c0-5e08-49af-9092-9e1636b34da0.png)
+
 
 
 
