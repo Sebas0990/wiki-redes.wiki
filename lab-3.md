@@ -18,6 +18,24 @@ y luego asignamos las ip a cada pc, correspondiente a su vlan
 Para el switch 3 se configuro su conexion con los otros 3 switch
 ![unknown (6)](https://user-images.githubusercontent.com/88167644/195227587-2812a5c0-5e08-49af-9092-9e1636b34da0.png)
 
+y para el router, se configuro su conexion con el switch 3
 
+![unknown (7)](https://user-images.githubusercontent.com/88167644/195229130-b296ae57-7c41-49b3-a315-a66b508e6f67.png)
+
+5. se confirma con el comando show run en el router
+
+6. se crearon durante la configuracion de los switches
+
+7. se confirma con el comando show vlan
+
+![imagen_2022-10-11_204229637](https://user-images.githubusercontent.com/88167644/195229449-2379914e-5908-41a6-9ea3-2af23f96f198.png)
+
+8. se creo 4 subinterfaces en el paso 4, uno por cada vlan y tambien se configuro el protocolo de encapsulamiento
+
+9. se confirma mandando un mensaje entre 2 pc de la misma vlan
+
+10.
+
+11. se vuelve a mandar un mensaje entre 2 pc, primero 2 en la misma vlan, y luego entre 2 de distintas vlan, todo esto mientras se ejecuta el comando  show ip traffic en el router que este conectado a uno de estos pc.
 
 
