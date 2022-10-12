@@ -10,5 +10,8 @@ y luego asignamos las ip a cada pc, correspondiente a su vlan
 
 <img width="121" alt="unknown - copia" src="https://user-images.githubusercontent.com/88167644/195218751-2050fbf1-1c62-470e-95c2-043adfca0b75.png">
 
+3. 
+![imagen_2022-10-11_190247513](https://user-images.githubusercontent.com/88167644/195219813-7bfc5e68-0154-4875-9173-c5cbecdac51d.png)
+
 
 
