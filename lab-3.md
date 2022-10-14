@@ -35,7 +35,7 @@ y para el router, se configuro su conexion con el switch 3
 
 9. se confirma mandando un mensaje entre 2 pc de la misma vlan
 
-10.
+10.se confirma usando Router# show sessions
 
 11. se vuelve a mandar un mensaje entre 2 pc, primero 2 en la misma vlan, y luego entre 2 de distintas vlan, todo esto mientras se ejecuta el comando  show ip traffic en el router que este conectado a uno de estos pc.
 
