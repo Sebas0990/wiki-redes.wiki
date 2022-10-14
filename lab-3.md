@@ -39,4 +39,4 @@ y para el router, se configuro su conexion con el switch 3
 
 11. se vuelve a mandar un mensaje entre 2 pc, primero 2 en la misma vlan, y luego entre 2 de distintas vlan, todo esto mientras se ejecuta el comando  show ip traffic en el router que este conectado a uno de estos pc.
 
-
+Conclusión: confirmamos que todo lo aprendido en clase de las vlan y el subneteo funciona, y durante el desarrollo por error pusimos como ip de una vlan la que nos dieron al inicio, lo cual causo muchos errores pero pudimos corregirlo y ya se nos quedo que no se debe hacer eso.
