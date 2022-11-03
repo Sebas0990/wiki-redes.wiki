@@ -19,7 +19,7 @@ Routers:
 
 Casa inteligente:
 
-Oficina
+Oficina:
 
 Servidores:
 
@@ -27,10 +27,16 @@ Socket:
 
 VERIFICACION:
 
+Campus: En cuanto a lo que fue la sección de campus, esta presentó el mayor inconveniente para las pruebas debido a la volatilidad del programa, tomando en cuenta que con la configuración requerida por el proyecto en si y sin ningún cambio en estas mismas, donde una prueba simple de PING podría funcionar perfectamente o el envió de un paquete ya fuese entre la misma o distintas VLANs también resultaba “succesful”, o en otros momentos solo funcionaba entre la misma VLAN, o viceversa.
+
+![image](https://user-images.githubusercontent.com/88167644/199789561-562db066-4849-4f71-b38b-78ab7fcd8349.png)
+
+
 RESULTADOS Y ANALISIS:
 
-Fuentes utilizadas:
- Prieto Fernández, R. (no date) Enrutamiento Entre vlans con packet tracer, Raúl Prieto Fernández. Available at: https://www.raulprietofernandez.net/blog/packet-tracer/enrutamiento-entre-vlans-con-packet-tracer (Accessed: November 3, 2022). 
+FUENTES UTILIZADAS:
+
+Prieto Fernández, R. (no date) Enrutamiento Entre vlans con packet tracer, Raúl Prieto Fernández. Available at: https://www.raulprietofernandez.net/blog/packet-tracer/enrutamiento-entre-vlans-con-packet-tracer (Accessed: November 3, 2022). 
 
 eclassvirtual (2019) Wireless LAN controller Y Lightweight Access Point, YouTube. YouTube. Available at: https://www.youtube.com/watch?v=RQeCZtRqhT0&amp;ab_channel=eclassvirtual (Accessed: November 3, 2022). 
 
