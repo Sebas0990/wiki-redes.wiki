@@ -15,16 +15,57 @@ y por ultimo, se configuro el router.
 ![image](https://user-images.githubusercontent.com/88167644/199778860-7331699c-b54d-4369-a344-e918c1595405.png)
 
 
-Routers: 
+Routers: Una vez se conectan los Router entre ellos pasamos al Subneteo para asignarle ip a cada uno dentro de la red wan.
 
-Casa inteligente: Casa Inteligente: La configuración de la casa inteligente fue bastante automática, como debería ser en la vida real, donde tanto los dispositivos IoT como la cafetera y la “ventana”, y los dispositivos “normales” como el celular y el PC se conectaron al GateWay a través de DCHP, y el Gateway si se le asignó una IP manualmente, siendo esta 192.168.52.1 con la máscara 255.255.255.0, y se habilitó el módulo de conexión inalámbrica (Wireless) con SSID de HomeGateway. Depués en los dispositivos inalámbricos se aplicó este SSID a la configuración y la conexión fue exitosa.
+![image](https://user-images.githubusercontent.com/88167644/199801843-5ba67ed3-e1d6-497e-bf96-eefad68a4963.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199801971-c03b37d0-e5a7-4089-953f-5fbdc89748bc.png)
+
+Se aplica la respectiva ip al serial del router junto con la mascara de subred para que todos estén dentro de la misma red. Y se realiza un show ip route para saber si los routers si se están comunicando entre ellos.
+
+![image](https://user-images.githubusercontent.com/88167644/199802646-8ae6b1c1-1aa7-4ba9-88a4-5de1c2c54b80.png)
+
+
+Casa inteligente: Casa Inteligente: La configuración de la casa inteligente fue bastante automática, como debería ser en la vida real, donde tanto los dispositivos IoT como la cafetera y la “ventana”, y los dispositivos “normales” como el celular y el PC se conectaron al GateWay a través de DCHP, y el Gateway si se le asignó una IP manualmente, siendo esta 192.168.52.1 con la máscara 255.255.255.0, y se habilitó el módulo de conexión inalámbrica (Wireless) con SSID de HomeGateway. Después en los dispositivos inalámbricos se aplicó este SSID a la configuración y la conexión fue exitosa.
 
 ![image](https://user-images.githubusercontent.com/88167644/199797600-94bc559f-40a8-4c42-bce6-796cfad9ea2a.png)
 
 ![image](https://user-images.githubusercontent.com/88167644/199797630-b947c723-7f09-4ee2-9fea-adbb065acb57.png)
 
+La configuración no se hace desde el LAP por la falta de capacidad de configuración, si no desde el WLC, el cual debe ser conectado al servidor desde los servicios de DCHP y poner tanto la IP del WLC como su máscara de subred y la default Gateway.
 
-Oficina:
+![image](https://user-images.githubusercontent.com/88167644/199801470-5c318c0c-5092-4450-8156-1512423b16f5.png)
+
+Oficina: La configuración de este segmento fue la segunda más interesante después de campus, debido a la hibridación entre cableado e inalámbrico. La configuración de IPs no es nada nuevo comparado con el resto de segmentos, y la parte de cableado funciona sin ningún problema después de su conexión.
+
+![image](https://user-images.githubusercontent.com/88167644/199801256-71a6638a-1d34-4157-8840-62393bd25ee8.png)
+
+La parte inalámbrica fue la que mostro la mayor complicación en cuanto a su configuración debido al uso de un LAP (Lightweight Access Point) y un WLC (Wireless LAN Controller) sin configurar, estos con sus IPs correspondientes.
+
+![image](https://user-images.githubusercontent.com/88167644/199801340-d9b63e48-9ba7-47ce-9949-18229eeb5355.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199801381-8b944864-8e55-4513-8725-d6aea4d68b11.png)
+
+
+Ya se puede ignorar el lado del servidor, ahora, desde el PC lo que toca hacer es entrar a la IP del WLC desde el buscador web, donde se configura tanto la IP del LAP, como su máscara y la SSID y contraseña que tendrá la red (la imagen a continuación no es de nuestra procedencia debido a un error de reconexión de servidores que parece ser causado por inestabilidad de Packet Tracer).
+
+![image](https://user-images.githubusercontent.com/88167644/199801564-f7cfc4dd-a3ad-47d6-8521-e3c5571913b2.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199801609-9e0df26c-a649-4a8e-ade5-5346a3c453ac.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199801651-0733022a-9543-4351-a1d7-6b8f087a2ae3.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199801692-305f41ef-73d3-4c89-b701-ba2cb5eba321.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199801726-d69cbac2-f17a-48b6-97c9-e132351adce7.png)
+
+Ya después de esto, se puede poner la IP del WLC en el LAP para que funcione como el conector para los dispositivos inalámbricos, después, en los dispositivos en la configuración o en PC Wireless se busca la SSID (ADMIN) y la contraseña (WPA2: Admin123), lo cual los conecta al LAP, y permite también conexión entre la parte cableada e inalámbrica.
+
+![image](https://user-images.githubusercontent.com/88167644/199802432-50149d13-9bbd-4693-a890-fa3d60d8b2e8.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199802457-c8acb159-db2b-4e9f-883a-d9f08e7083c6.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199802539-a0cb6987-e2b5-47d0-8e8e-ed9517270e2f.png)
 
 Servidores: Para los servidores se hizo un subneteo para 30 usuarios en cada servidor, dando como resultado las IPs 13.110.4.1 y 13.110.4.33, cada servidor usa la mascara 255.255.255.224, adicionalmente se habilito el servicio de dns para entrar al html alojado en el servidor.
 
