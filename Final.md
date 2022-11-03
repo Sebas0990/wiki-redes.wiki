@@ -1,5 +1,16 @@
 PROCEDIMIENTO
+Campus: 
 
-VERIFICACION
+Routers:
 
-RESULTADOS Y ANALISIS
+Casa inteligente:
+
+Oficina
+
+Servidores:
+
+Socket:
+
+VERIFICACION:
+
+RESULTADOS Y ANALISIS:
