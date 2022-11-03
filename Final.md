@@ -26,19 +26,19 @@ Se aplica la respectiva ip al serial del router junto con la mascara de subred p
 ![image](https://user-images.githubusercontent.com/88167644/199802646-8ae6b1c1-1aa7-4ba9-88a4-5de1c2c54b80.png)
 
 
-Casa inteligente: Casa Inteligente: La configuración de la casa inteligente fue bastante automática, como debería ser en la vida real, donde tanto los dispositivos IoT como la cafetera y la “ventana”, y los dispositivos “normales” como el celular y el PC se conectaron al GateWay a través de DCHP, y el Gateway si se le asignó una IP manualmente, siendo esta 192.168.52.1 con la máscara 255.255.255.0, y se habilitó el módulo de conexión inalámbrica (Wireless) con SSID de HomeGateway. Después en los dispositivos inalámbricos se aplicó este SSID a la configuración y la conexión fue exitosa.
+Casa inteligente: La configuración de la casa inteligente fue bastante automática, como debería ser en la vida real, donde tanto los dispositivos IoT como la cafetera y la “ventana”, y los dispositivos “normales” como el celular y el PC se conectaron al GateWay a través de DCHP, y el Gateway si se le asignó una IP manualmente, siendo esta 192.168.52.1 con la máscara 255.255.255.0, y se habilitó el módulo de conexión inalámbrica (Wireless) con SSID de HomeGateway. Después en los dispositivos inalámbricos se aplicó este SSID a la configuración y la conexión fue exitosa.
 
 ![image](https://user-images.githubusercontent.com/88167644/199797600-94bc559f-40a8-4c42-bce6-796cfad9ea2a.png)
 
 ![image](https://user-images.githubusercontent.com/88167644/199797630-b947c723-7f09-4ee2-9fea-adbb065acb57.png)
 
+Oficina: La configuración de este segmento fue la segunda más interesante después de campus, debido a la hibridación entre cableado e inalámbrico. La configuración de IPs no es nada nuevo comparado con el resto de segmentos, y la parte de cableado funciona sin ningún problema después de su conexión.
+
+![image](https://user-images.githubusercontent.com/88167644/199801256-71a6638a-1d34-4157-8840-62393bd25ee8.png)
 La configuración no se hace desde el LAP por la falta de capacidad de configuración, si no desde el WLC, el cual debe ser conectado al servidor desde los servicios de DCHP y poner tanto la IP del WLC como su máscara de subred y la default Gateway.
 
 ![image](https://user-images.githubusercontent.com/88167644/199801470-5c318c0c-5092-4450-8156-1512423b16f5.png)
 
-Oficina: La configuración de este segmento fue la segunda más interesante después de campus, debido a la hibridación entre cableado e inalámbrico. La configuración de IPs no es nada nuevo comparado con el resto de segmentos, y la parte de cableado funciona sin ningún problema después de su conexión.
-
-![image](https://user-images.githubusercontent.com/88167644/199801256-71a6638a-1d34-4157-8840-62393bd25ee8.png)
 
 La parte inalámbrica fue la que mostro la mayor complicación en cuanto a su configuración debido al uso de un LAP (Lightweight Access Point) y un WLC (Wireless LAN Controller) sin configurar, estos con sus IPs correspondientes.
 
