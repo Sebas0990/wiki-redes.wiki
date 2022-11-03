@@ -39,8 +39,17 @@ Campus: En cuanto a lo que fue la sección de campus, esta presentó el mayor in
 
 ![image](https://user-images.githubusercontent.com/88167644/199789561-562db066-4849-4f71-b38b-78ab7fcd8349.png)
 
+Oficinas: Este es un caso interesante en cuanto a la verificación que fue usada, más que todo debido al hecho de que en un principio todo funcionaba a la perfección, y las conexiones al LAP inalámbricas no tenían fallo alguno, igual con las conexiones cableadas, desafortunadamente, este ya no es el caso para el momento de escritura de esta wiki, donde las conexiones cableadas siguen funcionando sin problema, pero la conexión con el LAP es inestable y puede fallar sin previo aviso y su solución está siendo evitada por un error.
+
+![image](https://user-images.githubusercontent.com/88167644/199793219-db8ab103-bc40-4aa2-a6ce-5e8bc2ad36d4.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199793253-dc15f5d1-eca5-4376-acd6-f916d194af28.png)
+
+Casa Inteligente:
 
 RESULTADOS Y ANALISIS:
+
+
 
 FUENTES UTILIZADAS:
 
