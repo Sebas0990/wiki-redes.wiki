@@ -17,7 +17,12 @@ y por ultimo, se configuro el router.
 
 Routers: 
 
-Casa inteligente:
+Casa inteligente: Casa Inteligente: La configuración de la casa inteligente fue bastante automática, como debería ser en la vida real, donde tanto los dispositivos IoT como la cafetera y la “ventana”, y los dispositivos “normales” como el celular y el PC se conectaron al GateWay a través de DCHP, y el Gateway si se le asignó una IP manualmente, siendo esta 192.168.52.1 con la máscara 255.255.255.0, y se habilitó el módulo de conexión inalámbrica (Wireless) con SSID de HomeGateway. Depués en los dispositivos inalámbricos se aplicó este SSID a la configuración y la conexión fue exitosa.
+
+![image](https://user-images.githubusercontent.com/88167644/199797600-94bc559f-40a8-4c42-bce6-796cfad9ea2a.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199797630-b947c723-7f09-4ee2-9fea-adbb065acb57.png)
+
 
 Oficina:
 
@@ -52,9 +57,9 @@ Casa Inteligente: Este fue de todos el que mostró un funcionamiento al 100% inc
  
 ![image](https://user-images.githubusercontent.com/88167644/199796441-9ab77a55-1676-4f11-b675-2bccfedcba8d.png)
 
-RESULTADOS Y ANALISIS:
+ANALISIS:
 
-
+Como se pudo apreciar en la verificación de las conexiones, el problema suele ser la configuración del router, la cual suponemos que no hicimos debidamente ya que internamente en cada sección de la red (casa, campus, etc.) todo funciona con normalidad, pero a la hora de mover datos entre estas zonas, no se pudo realizar.
 
 FUENTES UTILIZADAS:
 
