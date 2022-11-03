@@ -21,9 +21,12 @@ Casa inteligente:
 
 Oficina:
 
-Servidores: Para los servidores se hizo un subneteo para 30 usuarios en cada servidor, dando como resultado las IPs 13.110.4.1 y 13.110.4.33, cada servidor usa la mascara 255.255.255.224.
+Servidores: Para los servidores se hizo un subneteo para 30 usuarios en cada servidor, dando como resultado las IPs 13.110.4.1 y 13.110.4.33, cada servidor usa la mascara 255.255.255.224, adicionalmente se habilito el servicio de dns para entrar al html alojado en el servidor.
 
 ![image](https://user-images.githubusercontent.com/88167644/199790160-ac163af2-2afb-48f7-b896-ee7c004fe216.png)
+
+![image](https://user-images.githubusercontent.com/88167644/199796820-441a7034-36cc-49e1-b014-1352ddc582f3.png)
+
 
 Socket: Para el socket se hicieron 2 programas en python, uno para los pc de campus, y otro para el servidor web, el de los pc se encarga de conectarse a el servidor con el protocolo TCP, envía un mensaje con un numero, luego recibe de vuelta el mismo mensaje y le suma 1 al numero, para luego re enviarlo. Y el del servidor se encarga de crear un PDU para recibir y reenviar el mensaje que le llega del pc.
 
@@ -45,7 +48,9 @@ Oficinas: Este es un caso interesante en cuanto a la verificación que fue usada
 
 ![image](https://user-images.githubusercontent.com/88167644/199793253-dc15f5d1-eca5-4376-acd6-f916d194af28.png)
 
-Casa Inteligente:
+Casa Inteligente: Este fue de todos el que mostró un funcionamiento al 100% incluso cuando estaba basado 90% en inalámbrico, donde tanto los clientes inalámbricos como el PC cableado perfectamente mantuvieron conexión exitosa.
+ 
+![image](https://user-images.githubusercontent.com/88167644/199796441-9ab77a55-1676-4f11-b675-2bccfedcba8d.png)
 
 RESULTADOS Y ANALISIS:
 
