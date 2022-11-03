@@ -28,3 +28,16 @@ Socket:
 VERIFICACION:
 
 RESULTADOS Y ANALISIS:
+
+Fuentes utilizadas:
+ Prieto Fernández, R. (no date) Enrutamiento Entre vlans con packet tracer, Raúl Prieto Fernández. Available at: https://www.raulprietofernandez.net/blog/packet-tracer/enrutamiento-entre-vlans-con-packet-tracer (Accessed: November 3, 2022). 
+
+eclassvirtual (2019) Wireless LAN controller Y Lightweight Access Point, YouTube. YouTube. Available at: https://www.youtube.com/watch?v=RQeCZtRqhT0&amp;ab_channel=eclassvirtual (Accessed: November 3, 2022). 
+
+Fernández Prieto, R. (no date) Configuración de Vlans en packet tracer, Raúl Prieto Fernández. Available at: https://www.raulprietofernandez.net/blog/packet-tracer/configuracion-de-vlans-en-packet-tracer (Accessed: November 3, 2022). 
+
+kyateyatiende, kyateyatiende (2013) Packet tracer: Configuración de Vlans para una red de un campus Universitario, Instituto. parte 1, YouTube. YouTube. Available at: https://www.youtube.com/watch?v=gj3s04TCGmE&amp;ab_channel=kyateyatiende (Accessed: November 3, 2022). 
+
+MasterHeHeGar, M.H.H.G. (2013) 19 - cómo configurar un access point para una red inalámbrica en packet tracer (CyERD), YouTube. YouTube. Available at: https://www.youtube.com/watch?v=2bir37EqT1A&amp;ab_channel=MasterHeHeGar (Accessed: November 3, 2022). 
+
+cisco networking academia (no date) Networking Essentials 2.0. cisco. Available at: https://lms.netacad.com/course/view.php?id=1390998. 
