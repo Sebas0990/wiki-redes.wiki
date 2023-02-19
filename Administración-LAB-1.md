@@ -47,8 +47,25 @@ Para configurar los switches simplemente se hizo la configuración de las vlan y
 ![image](https://user-images.githubusercontent.com/88167644/219909423-f449f3a3-2505-434e-adc6-228f07c7ad23.png)
 
 ## 5. Configurar DMZ
+
+Para la parte del DMZ, la parte principal del procedimiento realizado en ese segmento fue la configuracion del servidor, tanto DNS, como web, en cuanto al servidor DNS, solo tocaba asignarle una IP al puerto mismo del servidor, y en cuanto al servicio DNS en si, se puso el nombre a la página web y se le escribio la IP de destino, la cual es la que se configura desde el mismo servidor WEB, aparte de esto, no se hace mucho más en ese segmento de red.
+
+![image](https://user-images.githubusercontent.com/88167644/219909984-9051e67d-c8ae-4dba-a13f-fe341e75296d.png)
+![image](https://user-images.githubusercontent.com/88167644/219909961-4cbc5531-8f3c-40dd-8764-4618fd17745a.png)
+![image](https://user-images.githubusercontent.com/88167644/219909963-75fed6e3-55be-4860-a90b-8252338fa2f9.png)
+
 ## 6. Configurar Internet
+
+En la parte de la internet, se conecto los routers através de los cables seriales DTE, instalandole al router en si el modulo WIC-1T, HWIC-2T o NM-4E para el uso de este cable dependiendo de la necesidad, el 1T para solo un puerto, el modulo 2T para dos puertos seriales y el 4E para 4 de estos puertos seriales (la convencion no es 4T debido a que la conexion, modelo y escala de estos modulos es diferente), despúes de eso se escribieron las IP en los puertos seriales requeridos para el funcionamiento.
+
+![image](https://user-images.githubusercontent.com/88167644/219909988-0435277f-0ed8-4203-bc77-4cbd906a5bf5.png)
+
 ## 7. Hacer Access List
+
+los access list se deben de crear en los routers de la zona de internet de la siguiente manera: 
+![image](https://user-images.githubusercontent.com/88167644/219909834-bdc72388-79b6-4124-9fad-1bbc7504ba3c.png)
+deben estar ubicados en el ISP_FL y el ISP_NET para poder desviar ciertos mensajes por ciertas rutas. 
+
 ## Bibliografía:
 > https://www.youtube.com/watch?v=HmtxH5UlIS8&t=73s
 > https://www.youtube.com/watch?v=MX7l_oJlfls&t=4s
@@ -58,3 +75,11 @@ Para configurar los switches simplemente se hizo la configuración de las vlan y
 > https://www.youtube.com/watch?v=s-pyPyh3L4Y&t=27s
 > https://www.youtube.com/watch?v=PbkRkG0RAcw&t=517s
 > https://www.youtube.com/watch?v=WucmiYGduv4&t=160s
+> https://www.youtube.com/watch?v=EhB2hM6j1oQ&t=507s&ab_channel=DynamicCoder
+> https://www.youtube.com/watch?v=3XMyrIY2d2w&t=318s&ab_channel=marambiosisimo
+> https://www.youtube.com/watch?v=VOX3gNV0Q58&t=478s&ab_channel=JorgeArmijo
+> https://www.cisco.com/c/en/us/support/docs/ip/access-lists/26448-ACLsamples.html
+> https://www.manageengine.com/network-configuration-manager/configlets/configure-dhcp-server-cisco.html
+> https://eltallerdelbit.com/servidor-dhcp-packet-tracer/
+> https://www.instructables.com/How-to-Give-a-Static-IP-to-Devices-in-CISCO-PACKET/
+
