@@ -4,11 +4,29 @@
 
 ## 2. configuración de vlan
 
+* vlan 50
+* name Ing
+* vlan 100
+* name Tech
+* vlan 99
+* name Native
+
+### Asignar puertos del switch a las VLANs
+* interface range fa0/7-10
+* switchport access vlan 50
+* interface range fa0/11-15
+* switchport access vlan 100
+* end
+
+### Configurar la dirección de interfaz de administración
+* interface vlan99
+* ip address 172.20.8.10 255.255.255.0
+* no shutdown
 
 
-## 3.configuracion de servidor DHCP
-## 4. configurar switches
-## 5. configurar multilayer switch
-## 6. configurar DMZ
-## 7. configurar internet
-## 8. hacer access list
+## 3. Configuracion de servidor DHCP
+## 4. Configurar switches
+## 5. Configurar multilayer switch
+## 6. Configurar DMZ
+## 7. Configurar internet
+## 8. Hacer access list
