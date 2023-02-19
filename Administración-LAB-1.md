@@ -56,4 +56,3 @@ Para configurar los switches simplemente se hizo la configuración de las vlan y
 > https://www.youtube.com/watch?v=s-pyPyh3L4Y&t=27s
 > https://www.youtube.com/watch?v=PbkRkG0RAcw&t=517s
 > https://www.youtube.com/watch?v=WucmiYGduv4&t=160s
-***
