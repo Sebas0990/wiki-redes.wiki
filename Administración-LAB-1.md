@@ -4,6 +4,8 @@
 
 ## 2. configuración de vlan
 
+![image](https://user-images.githubusercontent.com/84819474/219908891-722b5e70-a4f1-4c49-8382-dcdd387538ac.png)
+
 * vlan 50
 * name Ing
 * vlan 100
