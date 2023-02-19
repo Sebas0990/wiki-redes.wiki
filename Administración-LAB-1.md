@@ -37,6 +37,9 @@ Para este caso encapsulamos todo lo referente a las Vlans por medio de dot1q par
 ![image](https://user-images.githubusercontent.com/84819474/219909304-bad32526-cf33-453b-8c37-0ad27f5b8b09.png)
 
 ## 4. Configurar switches
+
+
+
 ## 5. Configurar multilayer switch
 ## 6. Configurar DMZ
 ## 7. Configurar internet
