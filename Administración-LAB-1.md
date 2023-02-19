@@ -6,6 +6,8 @@
 
 ![image](https://user-images.githubusercontent.com/84819474/219909194-7736b458-4fcb-4279-8b1f-611c9538a817.png)
 
+![image](https://user-images.githubusercontent.com/84819474/219909740-54ed94b1-56b8-424a-a50c-c555855fa1e4.png)
+
 ![image](https://user-images.githubusercontent.com/84819474/219908891-722b5e70-a4f1-4c49-8382-dcdd387538ac.png)
 
 En el caso de la red Bogotá se hizo uso de PVST para montar la topología
