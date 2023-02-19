@@ -4,7 +4,11 @@
 
 ## 2. configuración de vlan
 
+![image](https://user-images.githubusercontent.com/84819474/219909194-7736b458-4fcb-4279-8b1f-611c9538a817.png)
+
 ![image](https://user-images.githubusercontent.com/84819474/219908891-722b5e70-a4f1-4c49-8382-dcdd387538ac.png)
+
+En el caso de la red Bogotá se hizo uso de PVST para montar la topología
 
 * vlan 50
 * name Ing
@@ -27,6 +31,11 @@
 
 
 ## 3. Configuracion de servidor DHCP
+
+Para este caso encapsulamos todo lo referente a las Vlans por medio de dot1q para que de esta manera cada una de las vlan pudiera obtener su direccion DCHP segun la vlan a la que pertenece, con el codigo ip helper-address 172.20.8.2
+![image](https://user-images.githubusercontent.com/84819474/219909272-09cb789b-06bf-4985-ba76-f7b966de732f.png)
+![image](https://user-images.githubusercontent.com/84819474/219909304-bad32526-cf33-453b-8c37-0ad27f5b8b09.png)
+
 ## 4. Configurar switches
 ## 5. Configurar multilayer switch
 ## 6. Configurar DMZ
