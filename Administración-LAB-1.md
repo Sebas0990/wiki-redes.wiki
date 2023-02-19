@@ -24,19 +24,19 @@ En el caso de la red Bogotá se hizo uso de PVST para montar la topología
 * switchport access vlan 100
 * end
 
-### Configurar la dirección de interfaz de administración
+### Configurar la Dirección de Interfaz de Administración
 * interface vlan99
 * ip address 172.20.8.10 255.255.255.0
 * no shutdown
 
 
-## 3. Configuracion de servidor DHCP
+## 3. Configuracion de Servidor DHCP
 
 Para este caso encapsulamos todo lo referente a las Vlans por medio de dot1q para que de esta manera cada una de las vlan pudiera obtener su direccion DCHP segun la vlan a la que pertenece, con el codigo ip helper-address 172.20.8.2
 ![image](https://user-images.githubusercontent.com/84819474/219909272-09cb789b-06bf-4985-ba76-f7b966de732f.png)
 ![image](https://user-images.githubusercontent.com/84819474/219909304-bad32526-cf33-453b-8c37-0ad27f5b8b09.png)
 
-## 4. Configurar switches y el multilayer switch
+## 4. Configurar Switches y el Multilayer Switch
 
 Para configurar los switches simplemente se hizo la configuración de las vlan y el trunkamiento entre ellos como en anteriores laboratorios:
 
@@ -45,8 +45,8 @@ Para configurar los switches simplemente se hizo la configuración de las vlan y
 ![image](https://user-images.githubusercontent.com/88167644/219909423-f449f3a3-2505-434e-adc6-228f07c7ad23.png)
 
 ## 5. Configurar DMZ
-## 6. Configurar internet
-## 7. Hacer access list
+## 6. Configurar Internet
+## 7. Hacer Access List
 ## Bibliografía:
 > https://www.youtube.com/watch?v=HmtxH5UlIS8&t=73s
 > https://www.youtube.com/watch?v=MX7l_oJlfls&t=4s
