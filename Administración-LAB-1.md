@@ -36,11 +36,12 @@ Para este caso encapsulamos todo lo referente a las Vlans por medio de dot1q par
 ![image](https://user-images.githubusercontent.com/84819474/219909272-09cb789b-06bf-4985-ba76-f7b966de732f.png)
 ![image](https://user-images.githubusercontent.com/84819474/219909304-bad32526-cf33-453b-8c37-0ad27f5b8b09.png)
 
-## 4. Configurar switches
+## 4. Configurar switches y el multilayer switch
 
+para configurar los switches simplemente se hizo la configuracion de las vlan y el trunkamiento entre ellos como en anteriores laboratorios
 
+![image](https://user-images.githubusercontent.com/88167644/219909423-f449f3a3-2505-434e-adc6-228f07c7ad23.png)
 
-## 5. Configurar multilayer switch
-## 6. Configurar DMZ
-## 7. Configurar internet
-## 8. Hacer access list
+## 5. Configurar DMZ
+## 6. Configurar internet
+## 7. Hacer access list
