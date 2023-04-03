@@ -3,9 +3,9 @@
 
 ![image](https://user-images.githubusercontent.com/84819474/229637906-ebfc9578-5f85-47cf-a275-83ae54a9cbf8.png)
 
-![image](https://user-images.githubusercontent.com/84819474/229637978-be9f0d90-cdc6-476d-90d8-609c81a669b4.png)
+![image](https://user-images.githubusercontent.com/84819474/229638110-8269caca-94b4-430d-b351-2b1352cbb967.png)
 
-![Uploading image.png…]()
+![image](https://user-images.githubusercontent.com/84819474/229637978-be9f0d90-cdc6-476d-90d8-609c81a669b4.png)
 
 
 ### Topología de Red
