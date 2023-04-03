@@ -6,6 +6,9 @@
 
 ### Topología de Red
 
+![image](https://user-images.githubusercontent.com/98623952/229635488-4e31e3fe-0fed-484c-9a21-1f59bb5adde7.png)
+
+
 ### Configurar Servicios de Red
 
 ### Access List
