@@ -1,15 +1,15 @@
-Esquema direccionamiento
+## Esquema Direccionamiento
 
-Topología de red
+## Topología de Red
 
-Configurar servicios de red
+## Configurar Servicios de Red
 
-Access list
+## Access List
 
-Configuración protocolos
+## Configuración Protocolos
 
-Servicio de migración
+## Servicio de Migración
 
-Verificación conectividad
+## Verificación Conectividad
 
 
