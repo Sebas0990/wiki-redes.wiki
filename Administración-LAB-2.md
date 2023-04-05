@@ -63,13 +63,20 @@
 
 ![image](https://user-images.githubusercontent.com/84819474/229954254-c0b46b96-9011-4b6d-ac61-535054eaec15.png)
 
-3.  
+3.  Por ultimo configuramos default gateaway para cada una de las vlan y activaremos el comando dual-ipv4-and-ipv6 default
 
+![image](https://user-images.githubusercontent.com/84819474/229954876-1016d106-2889-4f65-a9f7-070121a82e77.png)
+![image](https://user-images.githubusercontent.com/84819474/229954976-bbc45065-153c-44d3-9704-e0809262617f.png)
 
+4. Por ultimo comprobamos la conectividad por medio del comando ping.
+
+![image](https://user-images.githubusercontent.com/84819474/229955403-543fb662-016e-4ccd-aa03-da246ed30dfc.png)
 
 ### Access List
 
 La acces list debe de estar en el router ISP_NET y el ISP_FL, estos se encargan de que el rango de red de Madrid y el de Bogotá vayan por el camino correcto dado por las pautas del departamento de tecnología.
+
+![image](https://user-images.githubusercontent.com/84819474/229954657-db7b3d57-7724-4181-8d74-fbb6823caedb.png)
 
 ### Configuración Protocolos
 
