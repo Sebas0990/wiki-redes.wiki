@@ -44,6 +44,15 @@
 
 8. Por último se hizo la comprobación de la entrega de paquetes para cada uno a de las conexiones, para comprobar la entrega. 
 
+> **En la misma Vlan:**
+
+> ![image](https://user-images.githubusercontent.com/84819474/229951593-80674db9-52d9-4612-af60-1ac72c27d54f.png)
+
+> **En distinta Vlan:**
+
+> ![image](https://user-images.githubusercontent.com/84819474/229952017-b8d8fa01-dfb4-486c-bf58-20743a0d4ccc.png)
+
+
 ### Access List
 
 ### Configuración Protocolos
