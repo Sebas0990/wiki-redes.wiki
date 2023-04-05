@@ -12,6 +12,38 @@
 
 ### Configurar Servicios de Red
 
+**RED BOGOTÁ:**
+
+1. Lo primero que hicimos fue configurar las Vlan, con su debido encapsulamiento y dirección iPv6
+
+![image](https://user-images.githubusercontent.com/84819474/229949280-7c52def7-dc05-4ffa-a8f6-3853d4b08ee1.png)
+
+2. Posteriormente nos enfocamos en la capa física y truncamos los puertos interconectados entre los switches y con el router. Con esto ya podemos definir cuales son los puertos correspondientes a cada vlan.
+
+![image](https://user-images.githubusercontent.com/84819474/229950306-dfaf1a08-03ed-4c56-8342-339f0794ad3e.png)
+
+3. Verificamos el estado de las Vlan con sus respectivas direcciones en los switches. 
+
+![image](https://user-images.githubusercontent.com/84819474/229950345-fd1a10ab-8dec-47b3-b979-1fc40d5a2368.png)
+
+4. Realizamos las configuraciones correspondientes a la Vlan nativa. Activamos la vlan para cada uno de los switches y le otorgamos su dirección Ipv6 correpondiente. 
+
+![image](https://user-images.githubusercontent.com/84819474/229950379-8251eaab-365f-4d7b-88f1-0c3a9589b737.png)
+
+5. Activamos la opción de iPv6 automatico para definir la dirección de red en cada uno de los 4 computadores y verificamos que la dirección fuera coherente con la Vlan correpondiente. 
+
+![image](https://user-images.githubusercontent.com/84819474/229950435-571249f0-fc8b-4eb4-8f04-475712d65005.png)
+
+6. Por último comprobamos que la configuración se haya realizado de manera correcta haciendo ping entre computadores de la misma Vlan, distinta Vlan y entre PC y Router. 
+
+![image](https://user-images.githubusercontent.com/84819474/229950529-31832397-3a89-4ccf-b184-eea31f901b23.png)
+
+7. Se realizo el proceso de routing. Primero se les otorgo una dirección Ipv6 a los routers para habilitar la comunicación serial y posteriormente se hizo el routing para tener la tabla de enrutamiento. 
+
+![image](https://user-images.githubusercontent.com/84819474/229950562-5d3c2fbc-f08c-4baf-829c-9c24b3fc60cd.png)
+
+8. Por último se hizo la comprobación de la entrega de paquetes para cada uno a de las conexiones, para comprobar la entrega. 
+
 ### Access List
 
 ### Configuración Protocolos
