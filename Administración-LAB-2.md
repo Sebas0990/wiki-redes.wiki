@@ -78,10 +78,21 @@ La acces list debe de estar en el router ISP_NET y el ISP_FL, estos se encargan 
 
 ![image](https://user-images.githubusercontent.com/84819474/229954657-db7b3d57-7724-4181-8d74-fbb6823caedb.png)
 
-### Configuración Protocolos
 
 ### Servicio de Migración
 
-### Verificación Conectividad
+Para el uso de servicios de migración decidimos integrar un Tunneling que comunicara las redes de Bogotá y Madrid que contaban con una dirección iPv6 a traves de la red de Internet que contaba con iPv4. esto lo logramos por medio del uso de Protocolos OSPF-EIGRP:
+
+![image](https://user-images.githubusercontent.com/84819474/230232322-ca4c2e87-20a8-4f14-b191-715d62dcf3e1.png)
+![image](https://user-images.githubusercontent.com/84819474/230232347-a950b211-da42-4887-8246-4eede43e40a6.png)
+![image](https://user-images.githubusercontent.com/84819474/230232384-43db4e6c-e910-4e75-a5a2-2ed9f5f9b500.png)
+
+Por ultimo hicimos las pruebas de conectividad correspondientes al laboratorio con el comando ping, para obtener los siguientes resultados:
+
+![image](https://user-images.githubusercontent.com/84819474/230231932-c4e3468e-9c74-4e6f-bac5-8b998b3edc1a.png)
+![image](https://user-images.githubusercontent.com/84819474/229955403-543fb662-016e-4ccd-aa03-da246ed30dfc.png)
+![image](https://user-images.githubusercontent.com/84819474/229951593-80674db9-52d9-4612-af60-1ac72c27d54f.png)
+![image](https://user-images.githubusercontent.com/84819474/229952017-b8d8fa01-dfb4-486c-bf58-20743a0d4ccc.png)
+
 
 
