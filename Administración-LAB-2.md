@@ -55,13 +55,21 @@
 
 **RED MADRID:**
 
-1. Al igual que en la primera red, configuramos las Vlan y configuramos cada puerto de acuerdo a esto. Los puertos entre switches estan truncados y los que van a los PC estan habilitados para su correspondiente subred.
+1. Al igual que en la primera red, configuramos las Vlan con su respectivo encapsulamiento y configuramos cada puerto de acuerdo a esto. Los puertos entre switches estan truncados y los que van a los PC estan habilitados para su correspondiente subred.
 
 ![image](https://user-images.githubusercontent.com/84819474/229953516-48a626fb-da79-4a23-98a2-90347436975d.png)
+
+2. Por otro lado, configuramos las ip de cada uno de los PC ed manera estatica.
+
+![image](https://user-images.githubusercontent.com/84819474/229954254-c0b46b96-9011-4b6d-ac61-535054eaec15.png)
+
+3.  
 
 
 
 ### Access List
+
+La acces list debe de estar en el router ISP_NET y el ISP_FL, estos se encargan de que el rango de red de Madrid y el de Bogotá vayan por el camino correcto dado por las pautas del departamento de tecnología.
 
 ### Configuración Protocolos
 
