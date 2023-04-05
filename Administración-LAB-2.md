@@ -87,6 +87,8 @@ Para el uso de servicios de migración decidimos integrar un Tunneling que comun
 ![image](https://user-images.githubusercontent.com/84819474/230232347-a950b211-da42-4887-8246-4eede43e40a6.png)
 ![image](https://user-images.githubusercontent.com/84819474/230232384-43db4e6c-e910-4e75-a5a2-2ed9f5f9b500.png)
 
+### Pruebas de Conectividad:
+
 Por ultimo hicimos las pruebas de conectividad correspondientes al laboratorio con el comando ping, para obtener los siguientes resultados:
 
 ![image](https://user-images.githubusercontent.com/84819474/230231932-c4e3468e-9c74-4e6f-bac5-8b998b3edc1a.png)
