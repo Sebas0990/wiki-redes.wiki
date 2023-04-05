@@ -53,6 +53,14 @@
 > ![image](https://user-images.githubusercontent.com/84819474/229952017-b8d8fa01-dfb4-486c-bf58-20743a0d4ccc.png)
 
 
+**RED MADRID:**
+
+1. Al igual que en la primera red, configuramos las Vlan y configuramos cada puerto de acuerdo a esto. Los puertos entre switches estan truncados y los que van a los PC estan habilitados para su correspondiente subred.
+
+![image](https://user-images.githubusercontent.com/84819474/229953516-48a626fb-da79-4a23-98a2-90347436975d.png)
+
+
+
 ### Access List
 
 ### Configuración Protocolos
