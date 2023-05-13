@@ -35,7 +35,7 @@ Por otro lado necesitamos denegar el uso de SNMP a las demás VLANs por medio de
 2. Creamos la lista de acceso que permita el trafico SNMP desde la vlan 100:
 > ipv6 access-list Ges
 
-> permit udp (2001:1200:A4:100::/64 o 2001:1200:B4:100::/64) any eq snmp
+> permit udp (2001:1200:A4:100: :/64 o 2001:1200:B4:100: :/64) any eq snmp
 
 > deny ipv6 any any
 3, Si queremos denegar el trafico desde una vlan en especifico como para este ejemplo la Vlan 50 de la Intranet Bogota, usaremos el codigo:
