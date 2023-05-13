@@ -10,10 +10,10 @@ Para esto configuramos SNMP en la Vlan 100 de la red Bogotá (Departamento de Te
 > Router(config)# snmp-server community Red-rw RO
 
 > Router(config)# snmp-server community Red-ro RW
-3. Configuramos el acceso con la dirección ip 0.0.0.0 para permitir el acceso desde cualquier dirección ip 
-> snmp-server host 0.0.0.0 Red-rw
+3. Configuramos el acceso con la dirección ip 2001:1200:A4:2:: en la Intranet Bogota y 2001:1200:B4:2:: desde la Intranet Madrid para permitir el acceso desde las Vlan 100
+> snmp-server host [Dirección IP] Red-rw
 
-snmp-server host 0.0.0.0 Red-ro
+snmp-server host [Dirección IP] Red-ro
 4. Por ultimo, guardamos la configuración.
 > write memory 
 
