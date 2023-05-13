@@ -7,8 +7,9 @@ Para esto configuramos SNMP en la Vlan 100 de la red Bogotá (Departamento de Te
 
 > Router(config)#
 2. Le damos nivel de acceso lectura/escritura para que puedan gestionar sus respectivas Intranets.
-> Router(config)# snmp-server community public RO
-> Router(config)# snmp-server community public RW
+> Router(config)# snmp-server community Red-rw RO
+
+> Router(config)# snmp-server community Red-ro RW
 3. Configuramos los puertos 161 y 162 para las solicitudes entrates y salientes respectivamente
 
 Por otro lado necesitamos denegar el uso de SNMP a las demás VLANs por medio de un ACL:
