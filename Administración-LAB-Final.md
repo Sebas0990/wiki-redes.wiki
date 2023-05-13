@@ -10,7 +10,12 @@ Para esto configuramos SNMP en la Vlan 100 de la red Bogotá (Departamento de Te
 > Router(config)# snmp-server community Red-rw RO
 
 > Router(config)# snmp-server community Red-ro RW
-3. Configuramos los puertos 161 y 162 para las solicitudes entrates y salientes respectivamente
+3. Configuramos el acceso con la dirección ip 0.0.0.0 para permitir el acceso desde cualquier dirección ip 
+> snmp-server host 0.0.0.0 Red-rw
+
+snmp-server host 0.0.0.0 Red-ro
+4. Por ultimo, guardamos la configuración.
+> write memory 
 
 Por otro lado necesitamos denegar el uso de SNMP a las demás VLANs por medio de un ACL:
 
