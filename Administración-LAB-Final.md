@@ -20,7 +20,33 @@ snmp-server host [Dirección IP] Red-ro
 Por otro lado necesitamos denegar el uso de SNMP a las demás VLANs por medio de un ACL:
 
 1. Al igual que para configurara en SNMP nos dirigimos al CLI.
+2. Creamos la lista de acceso que permita el trafico SNMP desde la vlan 100:
+> ipv6 access-list Ges
+
+> permit udp (2001:1200:A4:100::/64 o 2001:1200:B4:100::/64) any eq snmp
+
+> deny ipv6 any any
+3, Si queremos denegar el trafico desde una vlan en especifico como para este ejemplo la Vlan 50 de la Intranet Bogota, usaremos el codigo:
+> ipv6 access-list Ges
+
+> deny udp 2001:1200:A3:50::/64 any eq snmp
+
+> deny ipv6 any any
+4. Por ultimo, aplicamos la ACL a las interfaces correpondientes:
+
+
 2. En el segmento de "Seguridad y Calidad de Servicio" damos click a "Configuración".
 3. Seleccionamos "Lista de Control de Acceso" y en "Agregar" creamos una nueva lista de control de acceso.
 4. Le damos uno nombre y en acción predeterminada seleccionamos "Denegar".
 5. Configuramos una regla de manera que le permita el trafico SNMP únicamente a las vlan 100 de cada una de las corespondientes intranets y por el contrario lo deniegue para las demas VLANs.
+
+## 2. Analizis de errores:
+En cuanto a los errores que encontramos durante el desarrollo, principalmente, lo que más nos afectó fue el hecho de que al estar basado en el laboratorio 2, el cual no lo realizamos de la mejor manera, tuvimos que solucionar cualquier error que hubiese quedado de ese laboratorio. Los errores que encontramos son:
+
+**No se logró configurar el puente:**
+Este error se solucionó aplicando una configuración correcta del CLI, pues en el lab 2 se nos olvidó algo tan simple como la parte de tunnel destination (y la dirección IPv4), lo que, por obvios motivos, no permitió un correcto funcionamiento.
+
+**Configuración de comunicación entre VLANs:**
+Este error se solucionó con la configuración correcta específicamente de los routers, pues como no se estaban dando interfaces virtuales correctas para las diferentes VLANs, la comunicación entre las mismas estaba siendo denegada por el router.
+
+Aparte de estos errores encontrados, vimos que tanto el servidor DNS como el DHCP presentaron fallas y estuvimos a punto de simplemente borrar el servidor DHCP y permitir que el router usara su función para simular un servidor, pero eventualmente se logró al configurar los switches con “ip dhcp pool (y nuestras IPs)”, después de esto el servidor envió de forma correcta las IPs y los PCs no tuvieron problema al recibirlas, y, al a ver configurado correctamente el DHCP, el DNS funcionó a la perfección.
