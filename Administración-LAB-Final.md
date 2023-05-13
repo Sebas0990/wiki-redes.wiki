@@ -19,7 +19,7 @@ snmp-server host 0.0.0.0 Red-ro
 
 Por otro lado necesitamos denegar el uso de SNMP a las demás VLANs por medio de un ACL:
 
-1. Al igual que para configurara en SNMP nos dirigimos a la pestaña de "Configuración".
+1. Al igual que para configurara en SNMP nos dirigimos al CLI.
 2. En el segmento de "Seguridad y Calidad de Servicio" damos click a "Configuración".
 3. Seleccionamos "Lista de Control de Acceso" y en "Agregar" creamos una nueva lista de control de acceso.
 4. Le damos uno nombre y en acción predeterminada seleccionamos "Denegar".
