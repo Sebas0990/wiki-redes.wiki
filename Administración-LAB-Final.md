@@ -33,7 +33,7 @@ Por otro lado necesitamos denegar el uso de SNMP a las demás VLANs por medio de
 
 > deny ipv6 any any
 
-3, Si queremos denegar el trafico desde una vlan en especifico como para este ejemplo la Vlan 50 de la Intranet Bogota, usaremos el codigo:
+3. Si queremos denegar el trafico desde una vlan en especifico como para este ejemplo la Vlan 50 de la Intranet Bogota, usaremos el codigo:
 > ipv6 access-list Ges
 
 > deny udp 2001:1200:A3:50::/64 any eq snmp
