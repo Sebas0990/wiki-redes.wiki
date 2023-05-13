@@ -4,6 +4,7 @@ Para esto configuramos SNMP en la Vlan 100 de la red Bogotá (Departamento de Te
 
 1. Seleccionamos el Router o los Switches de la red y entramos al CLI.
 > Router# configure terminal
+
 > Router(config)#
 2. Le damos nivel de acceso lectura/escritura para que puedan gestionar sus respectivas Intranets.
 > Router(config)# snmp-server community public RO
