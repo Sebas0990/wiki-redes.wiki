@@ -47,6 +47,8 @@ Por otro lado necesitamos denegar el uso de SNMP a las demás VLANs por medio de
 4. Le damos uno nombre y en acción predeterminada seleccionamos "Denegar".
 5. Configuramos una regla de manera que le permita el trafico SNMP únicamente a las vlan 100 de cada una de las corespondientes intranets y por el contrario lo deniegue para las demas VLANs.
 
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/a6ad59df-f07c-4326-a80f-93c913c8ab25)
+
 ## 2. Analizis de errores:
 En cuanto a los errores que encontramos durante el desarrollo, principalmente, lo que más nos afectó fue el hecho de que al estar basado en el laboratorio 2, el cual no lo realizamos de la mejor manera, tuvimos que solucionar cualquier error que hubiese quedado de ese laboratorio. Los errores que encontramos son:
 
