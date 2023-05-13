@@ -1,4 +1,16 @@
-## 1. Soporte de gestión de red en ambas Intranet utilizando el estándar SNMP.
+## 1. Configuración SNMP.
+
+El SNMP (Simple Network Management Protocol) es un protocolo de red que permite a los administradores de la red acceder a la información de los dispositivos en la misma como lo son, satos sobre su estado, configuración, rendimiento y uso de recursos. Adicionalmente nos permite la configuración de manera remota.
+
+Por otro lado este tiene un flujo bidireccional mediante el uso de "get" y "set". El administrador envía un mensaje "get", este mensaje contiene la información que se espera recibir dede una base de datos que contiene la información de los dispositivos de la red conocida como MIB para Base de Información de Gestión. Para esta solicitud en SNMP contesta con un "get-response" que contiene la información solicitada en la variable MIB.
+
+En caso de que el administrador desee cambiar la información en una variable MIB en el dispositivo de red, utilizaria un mensaje "set" con la nueva información que se desea cambiar en la variable MIB. El SNMP contesta con un "set-response" para confirmar que el cambio se a realizado de manera exitosa.
+
+Este flujo de mensajes SNMP se realiza de forma bidireccional entre dispositivos gestionados en diferentes Intranets, permitiendo a los administradores de red supervisar y controlar dispositivos de red de forma remota.
+
+Para analizar este flujo de mensajes, se puede utilizar el simulador de redes Cisco Packet Tracer y sus filtros de paquetes. Al configurar el SNMP en los dispositivos de red y enviar solicitudes "get" y "set" desde diferentes Intranets, se pueden capturar los paquetes SNMP en el simulador.
+
+Luego, utilizando los filtros de paquetes en Packet Tracer, se pueden analizar los paquetes SNMP capturados y verificar si se están enviando y recibiendo correctamente. Esto permite al administrador de red comprender cómo se intercambian los mensajes SNMP y cómo se comunican los dispositivos gestionados entre diferentes Intranets.
 
 Para esto configuramos SNMP en la Vlan 100 de la red Bogotá (Departamento de Tecnología) y la Vlan 100 de la red Madrid (Vicepresidencia) para esto seguimos los siguientes pasos:
 
@@ -10,7 +22,7 @@ Para esto configuramos SNMP en la Vlan 100 de la red Bogotá (Departamento de Te
 > Router(config)# snmp-server community Red-rw RO
 
 > Router(config)# snmp-server community Red-ro RW
-3. Configuramos el acceso con la dirección ip 2001:1200:A4:2:: en la Intranet Bogota y 2001:1200:B4:2:: desde la Intranet Madrid para permitir el acceso desde las Vlan 100
+3. Configuramos el acceso con la dirección ip 2001:1200:A4:2: : en la Intranet Bogota y 2001:1200:B4:2: : desde la Intranet Madrid para permitir el acceso desde las Vlan 100
 > snmp-server host [Dirección IP] Red-rw
 
 snmp-server host [Dirección IP] Red-ro
