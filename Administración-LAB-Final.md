@@ -6,13 +6,7 @@ Por otro lado este tiene un flujo bidireccional mediante el uso de "get" y "set"
 
 En caso de que el administrador desee cambiar la información en una variable MIB en el dispositivo de red, utilizaria un mensaje "set" con la nueva información que se desea cambiar en la variable MIB. El SNMP contesta con un "set-response" para confirmar que el cambio se a realizado de manera exitosa.
 
-Este flujo de mensajes SNMP se realiza de forma bidireccional entre dispositivos gestionados en diferentes Intranets, permitiendo a los administradores de red supervisar y controlar dispositivos de red de forma remota.
-
-Para analizar este flujo de mensajes, se puede utilizar el simulador de redes Cisco Packet Tracer y sus filtros de paquetes. Al configurar el SNMP en los dispositivos de red y enviar solicitudes "get" y "set" desde diferentes Intranets, se pueden capturar los paquetes SNMP en el simulador.
-
-Luego, utilizando los filtros de paquetes en Packet Tracer, se pueden analizar los paquetes SNMP capturados y verificar si se están enviando y recibiendo correctamente. Esto permite al administrador de red comprender cómo se intercambian los mensajes SNMP y cómo se comunican los dispositivos gestionados entre diferentes Intranets.
-
-Para esto configuramos SNMP en la Vlan 100 de la red Bogotá (Departamento de Tecnología) y la Vlan 100 de la red Madrid (Vicepresidencia) para esto seguimos los siguientes pasos:
+Para aplicar esto en Cisco Packet Tracer configuramos SNMP en la Vlan 100 de la red Bogotá (Departamento de Tecnología) y la Vlan 100 de la red Madrid (Vicepresidencia) para esto seguimos los siguientes pasos:
 
 1. Seleccionamos el Router o los Switches de la red y entramos al CLI.
 > Router# configure terminal
