@@ -28,6 +28,7 @@ Debido a que nuestro servidor WEB sale de un Servidor Remoto es necesario que el
 ![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/d761d36d-af22-4cbf-9d09-2051ff83ae55)
 ![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/74e02eab-4c1a-43cd-852c-c980c56f0b5a)
 ![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/601ca6e5-e86f-40af-86a8-e44de98cbd32)
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/9128d597-7967-4eab-8622-cfc2ecafbb81)
 
 ## 3. Configuración SNMP:
 
