@@ -1,4 +1,4 @@
-## 1. Servidores de WEB requeridos:
+## 1. Servidores de Red Requeridos:
 
 
 
