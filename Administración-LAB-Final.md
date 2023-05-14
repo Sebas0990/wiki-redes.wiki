@@ -1,6 +1,24 @@
 ## 1. Servicios de Red Requeridos:
 
+**Configuración de DHCP:**
+Este fue el protocolo que utilizamos para la asignación de iPv6 dinamicaspara todos los nodos. Para los casos de dispositivos como router o servidor de la red configuramos una pool de direcciones IP que se utilizarán para asignar a los dispositivos. En los dispositivos que se conecten a la red como usuarios, habilitamos la opción de obtener una dirección IP automáticamente a través de DHCP en la configuración de la interfaz del dispositivo.
 
+**Configuración de DNS:**
+Este es el Sistema de Nombres de Dominio (DNS) que utilizamos para darle un dominio a la dirección IP de nuestro servidor WEB. En este caso la IP http://2001:1200:C4:2::1 se convirtio en http://cisco.com. De esta manera sin importa cual de los dos utilicemos estaremos accediendo al mismo sitio.
+
+**Configuración de VLAN:**
+Las redes de área local virtuales (VLAN) nos permitieron segmentar las redes Intranet tanto de Bogota como de Madrid en múltiples redes lógicas. En el router o switch de la red se deben crear las VLAN y asignarles un número de identificación. Además, se deben asignar los puertos que se utilizarán para conectar los dispositivos a cada VLAN y crear los empaquetamientos de datos correspondientes para permitir la comunicación entre dispositivos de la misma o distinta Vlan sin importa el Switch al que estuvieran conectados. Posteriormente conectamos los PC al puerto de su Vlan correspondiente de manera que pudieran obtener su dirección IP correspondiente a su Vlan por medio del DHCP previamente configurado.
+
+
+**Configuración de UDP:**
+UDP (User Datagram Protocol) es un protocolo de comunicación en redes de computadoras que se utiliza para el intercambio de datos en Internet y otras redes. UDP es un protocolo de transporte sin conexión, lo que significa que no establece una conexión antes de transmitir datos. En lugar de ello, UDP simplemente envía los datos a través de la red y espera que lleguen a su destino.
+Una de las principales ventajas de UDP es su velocidad, ya que no tiene la sobrecarga asociada con la creación y mantenimiento de conexiones. Sin embargo, esta ventaja también puede ser una desventaja, ya que UDP no garantiza la entrega de paquetes o el orden en que se reciben. Por lo tanto, UDP es adecuado para aplicaciones que no requieren una transferencia de datos confiable y en tiempo real, como la transmisión de audio y video en tiempo real, los juegos en línea y las consultas de DNS.
+
+**Configuración de TCP:**
+TCP (Transmission Control Protocol) es un protocolo de comunicación en redes de computadoras que se utiliza para el intercambio de datos en Internet y otras redes. A diferencia de UDP, TCP es un protocolo de transporte orientado a conexión, lo que significa que establece una conexión antes de transmitir datos.
+Una vez que se ha establecido la conexión, TCP garantiza la entrega confiable y ordenada de los paquetes de datos enviados entre los dispositivos de origen y destino. Para asegurar la entrega confiable, TCP utiliza un mecanismo de control de flujo y un mecanismo de retransmisión de paquetes perdidos o corruptos.
+TCP es más lento que UDP debido a la sobrecarga adicional de establecer una conexión y garantizar la entrega confiable de los datos, pero es más adecuado para aplicaciones que requieren una transferencia de datos confiable, como la transferencia de archivos, correo electrónico y navegación web.
+En resumen, UDP es adecuado para aplicaciones que requieren una transferencia de datos en tiempo real y no confiable, mientras que TCP es adecuado para aplicaciones que requieren una transferencia de datos confiable pero no necesariamente en tiempo real.
 
 ## 2. Acceso al Servidor WEB:
 
