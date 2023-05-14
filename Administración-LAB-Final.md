@@ -1,4 +1,4 @@
-## 1. Servidores de Red Requeridos:
+## 1. Servicios de Red Requeridos:
 
 
 
@@ -75,3 +75,5 @@ Este error se solucionó aplicando una configuración correcta del CLI, pues en 
 Este error se solucionó con la configuración correcta específicamente de los routers, pues como no se estaban dando interfaces virtuales correctas para las diferentes VLANs, la comunicación entre las mismas estaba siendo denegada por el router.
 
 Aparte de estos errores encontrados, vimos que tanto el servidor DNS como el DHCP presentaron fallas y estuvimos a punto de simplemente borrar el servidor DHCP y permitir que el router usara su función para simular un servidor, pero eventualmente se logró al configurar los switches con “ip dhcp pool (y nuestras IPs)”, después de esto el servidor envió de forma correcta las IPs y los PCs no tuvieron problema al recibirlas, y, al a ver configurado correctamente el DHCP, el DNS funcionó a la perfección.
+
+## 5. Conclusión:
