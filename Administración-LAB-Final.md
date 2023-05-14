@@ -1,4 +1,5 @@
-## 1. Configuración SNMP.
+## 1. Acceso al Servidor WEB:
+## 3. Configuración SNMP:
 
 El SNMP (Simple Network Management Protocol) es un protocolo de red que permite a los administradores de la red acceder a la información de los dispositivos en la misma como lo son, satos sobre su estado, configuración, rendimiento y uso de recursos. Adicionalmente nos permite la configuración de manera remota.
 
@@ -52,7 +53,7 @@ Por otro lado necesitamos denegar el uso de SNMP a las demás VLANs por medio de
 ![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/ad1c2136-2707-4906-b54e-23b9c85b6937)
 ![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/24d91696-1947-49c0-a1a0-6c4042f721c8)
 
-## 2. Analizis de errores:
+## 4. Analizis de Errores:
 En cuanto a los errores que encontramos durante el desarrollo, principalmente, lo que más nos afectó fue el hecho de que al estar basado en el laboratorio 2, el cual no lo realizamos de la mejor manera, tuvimos que solucionar cualquier error que hubiese quedado de ese laboratorio. Los errores que encontramos son:
 
 **No se logró configurar el puente:**
