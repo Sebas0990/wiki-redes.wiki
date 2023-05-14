@@ -4,7 +4,12 @@
 
 ## 2. Acceso al Servidor WEB:
 
-Debido a que nuestro servidor WEB sale de un Servidor Remoto es necesario que el navegador realice una solicitud al puerto 80 para solicitudes HTTP o al 443 para conexiones HTTPS y el servidor responde con los datos solicitados:
+Debido a que nuestro servidor WEB sale de un Servidor Remoto es necesario que el navegador realice una solicitud al puerto 80 para solicitudes HTTP o al 443 para conexiones HTTPS y el servidor responde con los datos solicitados. En este caso los computadores que tienen permitido el acceso en la ACL a este servidor web con la PC2 de la Intranet Bogota y la PC5 de la Intranet Madrid, como podemos observar en el ejemplo:
+
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/7a8c269a-42ba-4863-bb97-74e790e5769b)
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/d761d36d-af22-4cbf-9d09-2051ff83ae55)
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/74e02eab-4c1a-43cd-852c-c980c56f0b5a)
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/601ca6e5-e86f-40af-86a8-e44de98cbd32)
 
 ## 3. Configuración SNMP:
 
