@@ -1,4 +1,7 @@
 ## 1. Acceso al Servidor WEB:
+
+Debido a que nuestro servidor WEB sale de un Servidor Remoto es necesario que el navegador realice una solicitud al puerto 80 para solicitudes HTTP o al 443 para conexiones HTTPS y el servidor responde con los datos solicitados:
+
 ## 3. Configuración SNMP:
 
 El SNMP (Simple Network Management Protocol) es un protocolo de red que permite a los administradores de la red acceder a la información de los dispositivos en la misma como lo son, satos sobre su estado, configuración, rendimiento y uso de recursos. Adicionalmente nos permite la configuración de manera remota.
