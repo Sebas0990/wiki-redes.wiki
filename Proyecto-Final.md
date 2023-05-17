@@ -21,8 +21,11 @@ Basado en el cotejamiento realizado, el controlador dará las indicaciones de co
 Hay una gran variedad de SDN que se clasifican a partir de su arquitectura y el enfoque utilizado. Sin embargo, estos no son excluyentes y pueden combinarse según las necesidades de la red. Los tipos de SDN son:
 
 •	Basado en controlador: Esta es la versión más tradicional, donde un controlador centralizado tiene el control sobre la red y toma decisiones de enrutamiento y gestión. El controlador se comunica con los dispositivos de red a través de protocolos como OpenFlow para programar y controlar el comportamiento de la red.
+
 •	Basado en enfoque de red virtual: En este caso se crean redes virtuales (VNs) dentro de una infraestructura física compartida. Cada VN tiene su propio plano de control y políticas de gestión independientes, lo que permite una mayor flexibilidad y aislamiento en la gestión de diferentes servicios o usuarios.
+
 •	Basado en enfoque descentralizado: En este enfoque, la inteligencia y el control se distribuyen en varios puntos de la red, en lugar de estar centralizados en un controlador. Esto permite una mayor autonomía y resiliencia en la gestión de la red, ya que cada dispositivo de red puede tomar decisiones locales.
+
 •	SDN en la nube: Este tipo de SDN se centra en la gestión y control de redes en entornos de nube. Permite una gestión centralizada y programable de la red en infraestructuras de nube, lo que facilita la implementación y configuración de servicios de red en entornos virtualizados.
 
 Desde el lado de lado de las ventajas, principalmente se puede ver la flexibilidad mejorada de la red, pues se puede configurar y modificar dinámicamente desde el control centralizado del plano de control, mejorando escalabilidad (es mucho más fácil controlar todo desde un punto centralizado que de muchos puntos pequeños en la red) y adaptación de la red. Aparte de esto, centralizar todo a un solo punto de control facilita la visibilidad de la red y su programabilidad, facilita la innovación (por la programabilidad) y es más eficiente en el uso de recursos (un solo nodo comparado a muchos nodos).
