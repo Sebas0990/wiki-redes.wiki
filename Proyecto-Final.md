@@ -40,7 +40,9 @@ Gracias a que Mininet permite la entrada de programación por Python, descargare
 
 ## 3.	Resultados:
 
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/05937b1c-09b5-4c18-b84a-8a1b8ebbf24a)
 
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/15d171b2-d472-40b4-8eee-48896734e38c)
 
 ## 4.	Conclusiones:
 
