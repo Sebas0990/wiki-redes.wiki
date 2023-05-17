@@ -32,17 +32,44 @@ Desde el lado de lado de las ventajas, principalmente se puede ver la flexibilid
 
 Sin embargo, a la hora de utilizar SDN es importante tener en cuenta que a pesar de que tiene un equipo detrás que trata de mejorar contantemente de igual manera todas sus limitaciones ya que al inicio puede ser más compleja, necesita contar con una infraestructura de red compatible que pueden generar costos adicionales si se implementa a una red antigua que necesite modificaciones, su centralización del control puede crear un punto único de falla aumentando la superficie de ataque potencial y la programabilidad de la red puede abrir nuevas vulnerabilidades si no se implementan medidas de seguridad adecuadas.
 
+
 ## 2.	Metodología:
 
 Para empezar con la instalación de la máquina virtual para iniciar todo este proyecto, se escoge VirtualBox como el motor basado en Ubuntu 20.04, este se instala para empezar descargando tanto la imagen de disco de Ubuntu (formato .iso) como el ejecutable de instalación de VirtualBox, se ejecuta el instalador como cualquier otro y, ya con esto, se procede a la instalación del sistema operativo en sí, lo cual se procede a hacer con las herramientas automáticas del VirtualBox (se le asigna por defecto 1GB RAM y 8GB en disco).
 
-Gracias a que Mininet permite la entrada de programación por Python, descargaremos algunas topologías de ejemplo que descomprimimos en el directorio “topo” de “project-1” 
+Lo primero que hacemos en VirtualBox básicamente es importar un dispositivo en formato .ovf que descargamos llamado Mininet, una vez ya lo hemos importado procedemos a correrlo desde la Virtual Box. Aquí es cuando nos encontramos con nuestro primer problema y es que no teníamos un computador cuya BIOS estuviera configurada para el proceso de virtualización por lo que tuvimos que cambiar de dispositivo. A pesar de esto una vez seleccionamos otro computador logramos correr el programa de manera efectiva.
+
+Una vez realizado este paso lo que hacemos a continuación es iniciar sesión. Es aquí cuando una vez mas nos encontramos entre la espada y la pared ya que para la simulación necesitábamos un ip valida sin embargo nos salía una que nos impedía la conexión y no entendíamos el conflicto. Aun así y una vez mas logramos darnos cuenta de nuestro error y cambiar el adaptador de network a tiempo a Bridged Adapter, RealTek el cual nos permitió no solo arreglar el problema de la ip si no que nos permitió correr la simulación de una vez por todas.
+
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/4d116996-7980-4e6f-9a55-a183006c99cc)
+
+En el apartado de configuración SDN, necesitamos proceder a la creación de una ControlBox que se logró implementar a través de dos aplicaciones la primera conocida como Putty que permite establecer la conexión entre nuestro computador y la maquina virtual y el segundo Xming X Server que cumpliría el rol de un launcher que nos permita crear una topología de una manera similar a la que seguimos en packet tarcer a través de una interfaz un poco más grafica. 
+
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/bc13fac7-82c1-4c96-a0cc-bfc17938d1b0)
+
+Posteriormente abrimos una sesión en Putty e insertamos en ella la ip que conseguimos directamente del VirtualBox. En Connectios, SSH y X11 verificamos que el forwarding este habilitado para poder correr la aplicación grafica desde una maquina remota para que podamos ver la interfaz gráfica en nuestro escritorio local a pesar de estar ejecutándolo en un servidor remoto. 
+
+![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/9ece12c2-a1d6-48a1-b652-43c89d8bd73e)
+
+Una vez realizados todos estos procedimientos estamos listos para iniciar sesión en Mininet directamente desde una instancia de Putty, una vez conseguimos el acceso abrimos la terminal de Putty gracias a los comandos del sistema operativo que estamos usando, en este caso Ubuntu, y empezamos a usar MiniNet y MiniEdit lo que nos permitirá por fin ver nuestra red empresarial de manera más lúdica y dinámica.
+
+Por último, para habilitar el SDN, utilizamos otra sesión de Putty en el que a través del comando pox tenemos un comando learning que empezara a estudiar la topología para crear el enrutamiento a través de lo que en nuestro caso fue un spanning tree. Cumpliendo el propósito de crear e implementar en una red empresarial un SDN.
+
+> sudo ~/pox/pox.py forwarding.l2_learning \
+> openflow.spanning_tree --no-flood --hold-down \
+> log.level --DEBUG samples.pretty_log \
+> openflow.discovery host_tracker \
+> info.packet_dump
+
 
 ## 3.	Resultados:
+
+Para este Proyecto utilizamos SDN que poseía en el plano de control donde estaban los computadores (6 Host), switches y un servidor conectado a través de NetLink para crear una red empresarial funcional con una gran serie de beneficios intrínsecos al uso e implementación del SDN.
 
 ![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/05937b1c-09b5-4c18-b84a-8a1b8ebbf24a)
 
 ![image](https://github.com/Sebas0990/wiki-redes/assets/84819474/15d171b2-d472-40b4-8eee-48896734e38c)
+
 
 ## 4.	Conclusiones:
 
