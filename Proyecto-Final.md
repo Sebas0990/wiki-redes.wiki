@@ -31,3 +31,31 @@ Hay una gran variedad de SDN que se clasifican a partir de su arquitectura y el 
 Desde el lado de lado de las ventajas, principalmente se puede ver la flexibilidad mejorada de la red, pues se puede configurar y modificar dinámicamente desde el control centralizado del plano de control, mejorando escalabilidad (es mucho más fácil controlar todo desde un punto centralizado que de muchos puntos pequeños en la red) y adaptación de la red. Aparte de esto, centralizar todo a un solo punto de control facilita la visibilidad de la red y su programabilidad, facilita la innovación (por la programabilidad) y es más eficiente en el uso de recursos (un solo nodo comparado a muchos nodos).
 
 Sin embargo, a la hora de utilizar SDN es importante tener en cuenta que a pesar de que tiene un equipo detrás que trata de mejorar contantemente de igual manera todas sus limitaciones ya que al inicio puede ser más compleja, necesita contar con una infraestructura de red compatible que pueden generar costos adicionales si se implementa a una red antigua que necesite modificaciones, su centralización del control puede crear un punto único de falla aumentando la superficie de ataque potencial y la programabilidad de la red puede abrir nuevas vulnerabilidades si no se implementan medidas de seguridad adecuadas.
+
+## 2.	Metodología:
+
+Para empezar con la instalación de la máquina virtual para iniciar todo este proyecto, se escoge VirtualBox como el motor basado en Ubuntu 20.04, este se instala para empezar descargando tanto la imagen de disco de Ubuntu (formato .iso) como el ejecutable de instalación de VirtualBox, se ejecuta el instalador como cualquier otro y, ya con esto, se procede a la instalación del sistema operativo en sí, lo cual se procede a hacer con las herramientas automáticas del VirtualBox (se le asigna por defecto 1GB RAM y 8GB en disco).
+
+Gracias a que Mininet permite la entrada de programación por Python, descargaremos algunas topologías de ejemplo que descomprimimos en el directorio “topo” de “project-1” 
+
+## 3.	Resultados:
+
+
+
+## 4.	Conclusiones:
+
+Para concluir, nos gustaría empezar diciendo que el uso de SDN y de la mininet para nuestro proyecto final acelero mucho algunos procesos que usualmente tomarían más tiempo y, aunque al principio nos generó más problemas de los que solucionó y nos generó muchas más dudas de las que tendríamos de no haberlo aplicado, a largo plazo fue un gran beneficio. Mininet para empezar porque da muchas más libertades y funcionalidades que Packet Tracer, y el protocolo SDN porque, como se dice en el escrito, facilita mucho después la configuración de los demás sistemas e interfaces. Junto con todo esto, se logró ver el beneficio de una máquina virtual (Virtual Machine o VM) para simular de mejor forma una red, con más facilidad y más seguridad que simular directamente en el computador principal.
+
+
+## 5.	Bibliografía: 
+
+[1].	 H. Othman S, Z. Zahriladha, I. Mahamod, S. Mohammed Mudhafar, A. Sameer y A. Hussein. "A comprehensive survey: Benefits, services, recent works, challenges, security, and use cases for SDN-VANET". IEEE Xplore. https://ieeexplore.ieee.org/abstract/document/9088232/ (accedido el 14 de mayo de 2023).
+
+[2].	 A. Panda, W. Zheng, X. Hu, A. Krishnamurthy y S. Shenker. "SCL: Simplifying distributed SDN control planes". USENIX | The Advanced Computing Systems Association. https://www.usenix.org/system/files/conference/nsdi17/nsdi17-panda-aurojit-scl.pdf (accedido el 14 de mayo de 2023).
+
+[3].	R. Amin, M. Reisslein and N. Shah, "Hybrid SDN Networks: A Survey of Existing Approaches," in IEEE Communications Surveys & Tutorials, vol. 20, no. 4, pp. 3259-3306, Fourthquarter 2018, doi: 10.1109/COMST.2018.2837161. (accedido el 16 de mayo de 2023).
+
+[4].	M. S. Elsayed, N. -A. Le-Khac and A. D. Jurcut, "InSDN: A Novel SDN Intrusion Dataset," in IEEE Access, vol. 8, pp. 165263-165284, 2020, doi: 10.1109/ACCESS.2020.3022633. (accedido el 16 de mayo de 2023).
+
+[5].	 N. Yahdiyani, A. Muna, S. Nurjanah, and S. wahyuni, “Peran Kepemimpinan Kepala Sekolah dalam Meningkatkan Kualitas Peserta didik di SDN Martapuro 2 Kabupaten Pasuruan”, Edupsycouns, vol. 2, no. 1, pp. 327-336, Apr. 2020. (accedido el 14 de mayo de 2023).
+
