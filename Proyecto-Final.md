@@ -1,4 +1,4 @@
-## Redes definidas por Software (SDN):
+## 1. Redes definidas por Software (SDN):
 
 SDN, también conocido como “Software-defined Networking” por sus siglas en inglés, es una arquitectura de redes en la cual los dispositivos de redes están segmentados en su funcionalidad al separar tanto el plano de datos como del plano de control, de tal forma que solo ciertos dispositivos se encuentran encargados de cada uno de estos segmentos. En este escrito, se va a presentar una descripción de SDN, su funcionamiento, su importancia, entre otras cosas como demostración de porque fue este protocolo el usado en el proyecto final.
 
